@@ -654,6 +654,9 @@ GTA 6 遊戲內畫面，非常細緻、非常真實。鏡頭是近距離拍攝�
 - [OpenAI GPT Image Documentation](https://platform.openai.com/docs/guides/image-generation)
 - [OpenAI API Reference](https://platform.openai.com/docs/api-reference/images)
 
+### 模型比較
+- [AI 提示詞圖鑑](https://prompt.aieo.tw/) - 180 段攝影與電影運鏡提示詞，一字不差交給 GPT Image 2.6（Sunburst 與 Flare），Nano Banana 3，Gemini 2.5 Flash Image，混元 3.5，Luma Uni-1.1 各畫一張並排比較，附每張價格與速度
+
 ### 社群
 - 在 X 上使用 #GPTImage2 分享你的提示詞與結果
 - 參與關於提示詞工程技巧的討論
