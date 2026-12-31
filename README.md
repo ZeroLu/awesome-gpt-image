@@ -1032,6 +1032,9 @@ Colorize this comic page and translate it into Chinese, placing the text in the 
 - [OpenAI GPT Image Documentation](https://platform.openai.com/docs/guides/image-generation)
 - [OpenAI API Reference](https://platform.openai.com/docs/api-reference/images)
 
+### Model Comparisons
+- [AI Prompt Atlas](https://prompt.aieo.tw/en/) - 180 photography and cinematography prompts run on GPT Image 2.6 (Sunburst and Flare), Nano Banana 3, Gemini 2.5 Flash Image, HunyuanImage 3.5 and Luma Uni-1.1, same text for every model, with images side by side plus price and speed per image
+
 ### Community
 - Share your prompts and results on X with #GPTImage2
 - Join discussions about prompt engineering techniques
